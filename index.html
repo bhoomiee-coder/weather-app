@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App</title>
+<link rel="stylesheet" href="theme/dist/css/adminlte.min.css">
+<link rel="stylesheet" href="theme/plugins/fontawesome-free/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+    <div class="card mt-4">
+        <div class="card-header">
+            <h2 class="card-title">Weather App</h2>
+        </div>
+        <div class="card-body">
+            <input type="text" class="form-control mb-3" id="cityInput" placeholder="Enter the city">
+            <button id="getWeatherBtn" class="btn btn-block bg-gradient-success btn-lg">Get Weather</button>
+            </div>
+            </div>
+</section>
+<div class="card mt-4">
+        <div class="card-header">
+            <h3 class="card-title">Weather Details</h3>
+        </div>
+            <h4 id="cityName"></h4>
+            <p id="temp"></p>
+            <p id="condition"></p>
+            <p id="humidity"></p>
+<p id="wind"></p>
+
+            </div>
+        </div>
+    
+
+<!-- jQuery + Admin LTE JS -->
+<script src="theme/plugins/jquery/jquery.min.js"></script>
+<script src="theme/dist/js/adminlte.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
